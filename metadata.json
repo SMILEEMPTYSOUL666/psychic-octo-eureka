@@ -1,0 +1,7 @@
+{
+  "name": "AI Headshot Pro",
+  "description": "Transform casual selfies into high-end professional headshots for LinkedIn, resumes, and corporate profiles using the power of Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
